@@ -5,27 +5,51 @@
   padding: 0;
   box-sizing: border-box;
 }
+
 html {
   font-size: 100%;
   scroll-behavior: smooth;
 }
+
 body {
-  background-color: var(--color-background);
+  background-color: var(--color-sub-text);
   color: var(--color-sub-text);
   font-family: var(--font-body);
   font-size: var(--font-size-md);
   line-height: 1.6;
 }
+
 img {
   display: block;
   max-width: 100%;
 }
+
 button,
 input,
 textarea,
 select {
   font: inherit;
 }
+
+header {
+  background-color: #e3dede;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  font-size: 1rem;
+}
+header li,
+header a {
+  list-style-type: none;
+  text-decoration: none;
+}
+header nav ul {
+  display: flex;
+  justify-content: space-between;
+  gap: 2rem;
+  font-size: 1rem;
+}
+
 :root {
   --color-background: #e3dede;
   --color-main-text: #333030;
@@ -38,3 +62,5 @@ select {
   --font-size-md: 1.75rem;
   --font-size-sm: 1rem;
 }
+
+/*# sourceMappingURL=style.css.map */
