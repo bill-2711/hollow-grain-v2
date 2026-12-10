@@ -12,7 +12,7 @@ html {
 }
 
 body {
-  background-color: var(--color-sub-text);
+  background-color: var(--color-background);
   color: var(--color-sub-text);
   font-family: var(--font-body);
   font-size: var(--font-size-md);
@@ -43,11 +43,24 @@ header a {
   list-style-type: none;
   text-decoration: none;
 }
-header nav ul {
+
+nav ul {
   display: flex;
   justify-content: space-between;
   gap: 2rem;
   font-size: 1rem;
+}
+
+.hero {
+  max-width: max-content;
+  text-align: left;
+  clip-path: polygon(0% 0%, 100% 0%, 100% 100%, 50% 100%, 50% 80%, 0% 80%);
+}
+.hero h3 {
+  width: 20rem;
+}
+.hero p {
+  width: 80rem;
 }
 
 :root {
