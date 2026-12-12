@@ -290,11 +290,13 @@ Placeholder imagery must be clearly separated from actual client work.
 
 ### Colors
 
-- #F5F1E9
-- Main page background
-- #292923
-- Main text and dark sections
--
-- Sub text
-- #DED5C8
-- Cards and subtle backgrounds
+Color palette
+Cream: #F5F0E8 (page background, text on dark)
+Warm sand: #D9C8AD (alternate sections, borders, footer)
+Walnut brown: #5C4033 (headings, nav, primary button)
+Charcoal: #2B2622 (body text)
+Sage green: #7D8F69 (accent: icons, tags, link underlines)
+Hover colors
+Walnut hover: #4A3329 (primary button hover)
+Sage hover: #5F7350 (secondary button hover, accent hover)
+Sand hover: #CDB894 (card or section hover, optional)

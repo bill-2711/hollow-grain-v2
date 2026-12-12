@@ -1,7 +1,7 @@
 @use "../abstracts/variables";
 
 header {
-  background-color: variables.$background-color;
+  background-color: variables.$first--col;
   display: flex;
   justify-content: space-around;
   align-items: center;
@@ -11,5 +11,26 @@ header {
   a {
     list-style-type: none;
     text-decoration: none;
+    color: variables.$third--col;
+
+    &:hover {
+      color: variables.$sixth--col;
+      transition: all 0.3s ease;
+    }
+  }
+}
+
+.btn--convo {
+  background-color: variables.$third--col;
+  color: variables.$first--col;
+  padding: 0.5rem 2.5rem;
+  margin: 1rem;
+  outline: none;
+  border-radius: 10rem;
+  transition: background 0.3s ease;
+
+  &:hover {
+    background-color: variables.$sixth--col;
+    color: variables.$first--col;
   }
 }

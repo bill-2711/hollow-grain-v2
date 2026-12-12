@@ -1,10 +1,24 @@
 // ========================================
 // BRAND COLOURS
 // ========================================
-$primary-color: #333030;
-$secondary-color: #8b8687;
-$tertiary-colors: #464344;
-$background-color: #e3dede;
+//page background, text on dark
+$first--col: #f5f0e8;
+//alternate sections, borders, footer
+$second--col: #d9c8ad;
+// headings, nav, primary button
+$third--col: #5c4033;
+// body text
+$fourth--col: #2b2622;
+//accent: icons, tags, link underlines
+$fifth--col: #7d8f69;
+
+// hovers
+//primary button hover
+$sixth--col: #4a3329;
+// secondary button hover, accent hover)
+$seven--col: #5f7350;
+//card or section hover, optional
+$eight--col: #cdb894;
 
 // ========================================
 // TYPOGRAPHY
@@ -14,10 +28,9 @@ $font-heading: "Cormorant Garamond", serif;
 $font-body: "DM Sans", sans-serif;
 
 // FONT SIZES
-$font-size-xl: 4rem; // 64px
-$font-size-lg: 2.75rem; // 44px
-$font-size-md: 1.75rem; // 28px
-$font-size-sm: 1rem; // 16px
+$font-size-lg: 2.986rem;
+$font-size-md: 2.074rem;
+$font-size-sm: 1.44rem;
 
 // FONT WEIGHTS
 $font-regular: 400;

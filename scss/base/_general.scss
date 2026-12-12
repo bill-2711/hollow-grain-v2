@@ -1,15 +1,15 @@
 @use "../abstracts/variables";
 
 html {
-  font-size: 100%;
+  font-size: 87.5%;
   scroll-behavior: smooth;
 }
 
 body {
-  background-color: var(--color-background);
-  color: var(--color-sub-text);
-  font-family: var(--font-body);
-  font-size: var(--font-size-md);
+  background-color: variables.$first--col;
+  color: variables.$fourth--col;
+  font-family: variables.$font-body;
+  // font-size: var(--font-size-md);
   line-height: 1.6;
 }
 
