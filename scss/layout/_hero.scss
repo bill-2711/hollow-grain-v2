@@ -1,16 +1,27 @@
 @use "../abstracts/variables";
+@use "../base/general";
 
 .hero {
-  max-width: max-content;
   text-align: left;
-  clip-path: polygon(0% 0%, 100% 0%, 100% 100%, 50% 100%, 50% 80%, 0% 80%);
+  min-height: 96vh;
 
-  h3 {
-    width: 20rem;
+  .sub--hero {
+    overflow: hidden;
+    position: absolute;
+    color: variables.$primary-color;
+    max-width: 50%;
+    bottom: 3rem;
+    height: fit-content;
+  }
+
+  h1 {
+    max-width: fit-content;
+    color: variables.$primary-color;
+    font-size: variables.$font-size-md;
   }
 
   p {
-    // width: variables.$font-size-xl;
-    width: 80rem;
+    font-size: variables.$font-size-sm;
+    max-width: 60ch;
   }
 }

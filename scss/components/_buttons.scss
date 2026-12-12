@@ -1,0 +1,15 @@
+@use "../abstracts/variables";
+@use "../base/general";
+
+.btn--primary {
+  font-size: variables.$font-size-sm;
+  background-color: variables.$secondary-color;
+  outline: none;
+  padding: 0.5rem;
+  border-radius: 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: variables.$primary-color;
+  text-decoration: none;
+}
