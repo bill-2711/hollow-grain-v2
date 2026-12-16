@@ -16,6 +16,9 @@ body {
   color: #2b2622;
   font-family: "DM Sans", sans-serif;
   line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
 }
 
 img {
@@ -35,10 +38,12 @@ header {
   display: flex;
   justify-content: space-around;
   align-items: center;
-  font-size: 1.44rem;
+  /* font-size: 1.44rem; */
+  padding: 0.5rem;
 }
 header li,
-header a {
+header a,
+a {
   list-style-type: none;
   text-decoration: none;
   color: #5c4033;
@@ -53,7 +58,7 @@ header a:hover {
   background-color: #5c4033;
   color: #f5f0e8;
   padding: 0.5rem 2.5rem;
-  margin: 1rem;
+  /* margin: 1rem; */
   outline: none;
   border-radius: 10rem;
   transition: background 0.3s ease;
@@ -71,14 +76,40 @@ nav ul {
 }
 
 .hero {
-  max-width: 100wv;
+  max-width: 100vw;
   text-align: left;
-}
-.hero h3 {
-  width: 20rem;
-}
-.hero p {
-  width: 80rem;
+  background-color: bisque;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-end;
+  flex: 1;
 }
 
+.hero-text {
+  background-color: azure;
+  max-width: 50%;
+  flex: 1;
+  display: flex;
+  gap: 1rem;
+  flex-direction: column;
+  justify-content: center;
+  line-height: 1.6;
+}
+
+.hero h3 {
+  max-width: fit-content;
+  font-size: 2rem;
+}
+
+.hero p {
+  max-width: 70%;
+  font-size: 1.4rem;
+}
+
+.hero-buttons {
+  display: flex;
+  max-width: fit-content;
+  gap: 1rem;
+}
 /*# sourceMappingURL=style.css.map */

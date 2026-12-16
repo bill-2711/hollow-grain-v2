@@ -5,7 +5,8 @@ header {
   display: flex;
   justify-content: space-around;
   align-items: center;
-  font-size: variables.$font-size-sm;
+  // font-size: variables.$font-size-sm;
+  padding: 0.5rem;
 
   li,
   a {
@@ -24,7 +25,7 @@ header {
   background-color: variables.$third--col;
   color: variables.$first--col;
   padding: 0.5rem 2.5rem;
-  margin: 1rem;
+  // margin: 1rem;
   outline: none;
   border-radius: 10rem;
   transition: background 0.3s ease;
