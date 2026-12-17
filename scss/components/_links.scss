@@ -1,0 +1,7 @@
+@use "../abstracts/variables";
+
+.btn-primary {
+  text-decoration: none;
+  color: variables.$third--col;
+  font-size: variables.$font-size-sm;
+}
