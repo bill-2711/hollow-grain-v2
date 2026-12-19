@@ -16,11 +16,9 @@ body {
   color: #2b2622;
   font-family: "DM Sans", sans-serif;
   line-height: 1.6;
-}
-
-img {
-  display: block;
-  max-width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
 }
 
 button,
@@ -42,6 +40,26 @@ select {
   color: #f5f0e8;
 }
 
+.btn--convo {
+  background-color: #5c4033;
+  color: #f5f0e8;
+  padding: 0.5rem 2.5rem;
+  outline: none;
+  border-radius: 10rem;
+  transition: background 0.3s ease;
+}
+.btn--convo:hover {
+  background-color: #4a3329;
+  color: #f5f0e8;
+}
+
+header {
+  background-color: #f5f0e8;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 0.5rem;
+}
 header li,
 header a {
   list-style-type: none;
@@ -54,24 +72,6 @@ header a:hover {
   color: #4a3329;
   transition: all 0.3s ease;
 }
-header li:hover .hero-sub-text-btn,
-header a:hover .hero-sub-text-btn {
-  color: #f5f0e8;
-}
-
-.btn-primary {
-  text-decoration: none;
-  color: #5c4033;
-  font-size: 1.44rem;
-}
-
-header {
-  background-color: #f5f0e8;
-  display: flex;
-  justify-content: space-around;
-  align-items: center;
-  font-size: 1.44rem;
-}
 
 nav ul {
   display: flex;
@@ -81,15 +81,13 @@ nav ul {
 }
 
 .hero {
-  background-color: red;
   min-height: 92.8vh;
   max-width: 100wv;
   text-align: left;
   display: flex;
   justify-content: space-between;
 }
-.hero-sub-text {
-  background-color: yellow;
+.hero-text {
   display: flex;
   flex-direction: column;
   align-items: left;
@@ -97,24 +95,19 @@ nav ul {
   gap: 1.5rem;
   max-width: 50%;
 }
-.hero-sub-text-btn {
-  background-color: red;
-}
-.hero-sub-text-btn a {
+.hero-btn a {
   list-style-type: none;
   text-decoration: none;
   color: #f5f0e8;
   font-size: 1.44rem;
 }
-.hero-sub-text-btn a:hover {
+.hero-btn a:hover {
   color: #f5f0e8;
   transition: all 0.3s ease;
 }
-.hero-sub-text-btn {
+.hero-btn {
   display: flex;
-}
-.hero-img {
-  height: fit-content;
+  gap: 1rem;
 }
 .hero h3 {
   max-width: fit-content;

@@ -1,10 +1,23 @@
 @use "../abstracts/variables";
-@use "../components/buttons";
 
 header {
   background-color: variables.$first--col;
   display: flex;
   justify-content: space-around;
   align-items: center;
-  font-size: variables.$font-size-sm;
+
+  // font-size: variables.$font-size-sm;
+  padding: 0.5rem;
+  li,
+  a {
+    list-style-type: none;
+    text-decoration: none;
+    color: variables.$third--col;
+    font-size: variables.$font-size-sm;
+
+    &:hover {
+      color: variables.$sixth--col;
+      transition: all 0.3s ease;
+    }
+  }
 }
