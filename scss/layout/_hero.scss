@@ -2,25 +2,32 @@
 @use "../layout/header";
 @use "../components/buttons";
 .hero {
-  // background-color: red;
-  min-height: 92.8vh;
-  max-width: 100wv;
+  min-height: 100vh;
+  position: relative;
   text-align: left;
   display: flex;
   justify-content: space-between;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(43, 38, 34, 0.68) 0%,
+      rgba(43, 38, 34, 0.35) 45%,
+      rgba(43, 38, 34, 0.05) 100%
+    ),
+    url("./../../img/minimal-kitchen-with-dining-table.jpg") center/100% auto
+      no-repeat;
 
   &-text {
-    // background-color: yellow;
     display: flex;
     flex-direction: column;
-    align-items: left;
-    justify-content: center;
+    justify-content: flex-end;
     gap: 1.5rem;
     max-width: 50%;
+    color: variables.$second--col;
+    padding: 0 0 4rem 14.5rem;
   }
 
   &-btn {
-    // background-color: red;
     a {
       list-style-type: none;
       text-decoration: none;
@@ -43,6 +50,32 @@
 
   p {
     font-size: variables.$font-size-sm;
-    max-width: fit-content;
+    max-width: 85%;
+  }
+
+  &-clients {
+    // max-width: fit-content;
+    display: flex;
+    align-items: center;
+
+    span {
+      &:not(:first-child) {
+        margin-left: -15px;
+      }
+      img {
+        border: 4px solid variables.$third--col;
+        border-radius: 100%;
+        width: 4rem;
+        height: 4rem;
+      }
+    }
+    p {
+      padding-left: 15px;
+
+      span {
+        font-size: x-large;
+        font-weight: bold;
+      }
+    }
   }
 }

@@ -4,7 +4,17 @@ nav {
   ul {
     display: flex;
     justify-content: space-between;
-    gap: 2rem;
+    gap: 4rem;
     font-size: variables.$font-size-sm;
+
+    li,
+    a {
+      transition: all 0.3s ease;
+
+      &:hover,
+      &:active {
+        transform: scale(1.1);
+      }
+    }
   }
 }

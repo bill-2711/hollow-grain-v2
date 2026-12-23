@@ -300,3 +300,4 @@ Hover colors
 Walnut hover: #4A3329 (primary button hover)
 Sage hover: #5F7350 (secondary button hover, accent hover)
 Sand hover: #CDB894 (card or section hover, optional)
+Header background color: #2B2622

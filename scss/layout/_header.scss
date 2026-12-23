@@ -1,23 +1,32 @@
 @use "../abstracts/variables";
 
 header {
-  background-color: variables.$first--col;
+  // background-color: variables.$second--col;
+  position: absolute;
+  width: 100%;
+  z-index: 1;
   display: flex;
   justify-content: space-around;
   align-items: center;
 
-  // font-size: variables.$font-size-sm;
   padding: 0.5rem;
   li,
   a {
     list-style-type: none;
     text-decoration: none;
-    color: variables.$third--col;
+    text-transform: capitalize;
+    color: variables.$second--col;
     font-size: variables.$font-size-sm;
+    transition: all 0.3s ease;
 
     &:hover {
       color: variables.$sixth--col;
       transition: all 0.3s ease;
     }
+  }
+
+  .logo {
+    font-size: x-large;
+    font-weight: bold;
   }
 }
